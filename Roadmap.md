@@ -1,5 +1,5 @@
 # Code style
-- [x] use eslint with config `eslint-config-hexo`
+- [x] use eslint with config `eslint:recommended`
 
 # Test and coverage
 - [x] Add basic unit test using mocha as test runner
