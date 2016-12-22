@@ -7,7 +7,7 @@
 
 # Continuous Integration
 - [x] Add Travis configuration
-- [x] Compatibility: support node_js version 4,6,7
+- [x] Compatibility: track upstream node_js compatibility settings
 
 # Structure
 - [x] Split renderer logic and hexo renderer register
